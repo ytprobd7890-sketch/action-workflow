@@ -1,27 +1,25 @@
 [
   {
-    "number": 1,
-    "page_url": "https://www.picview.online/2026/11/14_2.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
-    "direct_urls": [],
-    "embed_urls": []
-  },
-  {
-    "number": 2,
     "page_url": "https://www.picview.online/2026/11/14_20.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
+    "title": "সাত পাকে বাঁধা 16 নভেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju1UKr9IFajhHSnaEHGJpx5FrwbaGbNXwO-EmI9P9g1Df1P8MG-leLSIo5n5Mu_EQngrjYH-7k9Kj0yGw6YoB4mxzZZq3m1ebZ8uvzVSvJ-qxnab7JL7dWWtoKVQ6ZZM15xsmvlmpU8NDJIZpj40mQF1OuRUTw-W2AoMxV__7me1MevlkB21HsvHMjDQo/w1600-h1600-p-k-no-nu/1002921952.jpg",
     "direct_urls": [],
-    "embed_urls": []
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dwUlVmCwhMcIv2IorDt-FCgwPbrxKKA-BZYYOPjy5wURFw3LWKnpMn7g9i3xv3t8S5GNKJS9S6Gicyc17qnI3HNrEwJibvOIfQm1CYdzav2RIesD2DYGfbQE58QnH2Wd73LMnw&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 1
   },
   {
-    "number": 3,
     "page_url": "https://www.picview.online/2026/11/14_372.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
+    "title": "সাত পাকে বাঁধা 18 নভেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlSHo9vLLjE2lpdpcBpFcRuZiTAOYZDo2-sX8ensgrnMCknFUZHRHWbu8_rxKrOw4WlMdPvkCorsAfWhaWwlm6krdgaiYMuvObrx1y-GDwwFfHebgsK_uQ3FC5arlIoQSsPfqmPYOIAEplIq68Yv1qHUB3xJphw3-AZmiLqmU44Qljym-2_BKWrQVZQ8s/w1600-h1600-p-k-no-nu/1002922238.jpg",
     "direct_urls": [],
-    "embed_urls": []
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dwJJqYvhFSTmjfJL0YntX0N3XkZM7sbJlYkU68UPGKp6t1WKdua1GUuO7OA30E2BW59v48ivvZTsxm3aGH6D7l52rKGUVs1rJBnKmmGFV7ziz_0chpVHsW3mbiXELDA6idwDDQ&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 2
   },
   {
     "page_url": "https://www.picview.online/2026/11/14_93.html",
@@ -29,18 +27,21 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpArYe7Nt5PvZ17xx1Mfb5b4EJcDGPm3V9foJ95dy563mQvgNSQnGlxUmeTjxsEy47ZaGLK7ozsF89vy39L5WSMITaYeJ0l3VtvxrP630cn7Iv3g6_G2TmlT2PUGmBVWMktd6f8L0UD903a9BVQVl7rRDqd3vxlW-ZbWcImSoeVlf82mstyH1pARx6DNZA/w1600-h1600-p-k-no-nu/IMG_20261115_192025_080.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dwfY5TaCCAoj7ncRYohX2UIxKijfiRid2_zbiU_sA6G8W6plqqCcRYvwGz2ciU_3e6sTp-94tJL4pDpsPZgUsu3sz_ET_GmUE8l2pojqh83068k8A-C6S-g6FIaro9VK3XyWQ&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dxYC_vz53TXSDtMWjbuE9EfuhzO3TEk2OhX8ELFBtphNRVUApeLuu29FkrV6C8o4cjRXVn_6P0QHf2NAvc6nTyxbog_2Ok3DNyraR_9_djieJyLfDSCV7l7DKDxBzwqpsBInm0&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 3
+  },
+  {
+    "page_url": "https://www.picview.online/2026/11/17_11.html",
+    "title": "সাত পাকে বাঁধা 19 নভেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSsbqyN4sWks-AL6UicTWmaIfN5u1BmsYWfX7FVBbUb0enTXFx5Y5Bu8je9TqzCwe0yOGBwEQGXVOk0tgeJ03zE-UUfOk73nmCDPiu0ZFFNRt-yaj2U_AK7Aca4CRVrxuZDlS2PLHR8G47IChfumK1A5GjQb6g-KUcgM8D_ATDsWt1stQh9xP456CeiAQ/w1600-h1600-p-k-no-nu/1002922354.jpg",
+    "direct_urls": [],
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dzRN28KAHAnepl8yevhYPxo2YO6RPvcWWqKnMCTN4L22ZQMrx9O2xCoNj3aRB3OJdCuKOr4yk1Qr6eDwHDzVUt2CdR0mBU2_WIB6hxQj3MGjdV6o_JgimMYk5ioum0xZyLuNZM&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
     "number": 4
-  },
-  {
-    "number": 5,
-    "page_url": "https://www.picview.online/2026/11/17_11.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
-    "direct_urls": [],
-    "embed_urls": []
   },
   {
     "page_url": "https://www.picview.online/2026/11/17_5.html",
@@ -48,10 +49,10 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNtUE-qI_RviqbdInC2y4c2YPKviJQitfcZK9J9PV8sCx_XKIEiNrxURnAo_rxJtfUsBIyGQjVUdpyN4d6PS9p1xMXZ2UvoPt7M-4GPc4rCevYhvMjXs5Oiqe3ya34IJvaHBATeiSEyKJQl5FXDGcN5y8ub4YwwVlFs6Qb9NSKYxqtpaQivaO4ur_XhBTl/w1600-h1600-p-k-no-nu/IMG_20261121_182139_030.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dzxi6uFTsYEncB24VgAqQbMdxbyYOjL89AsXWOqKflwB2ib0a7fciqohnY-ZFZMPTzY1KxyaQOTRyZ1OszT-ZBIKJAeGuf_ULCg86GN_JfxpYMoP-1M1w6oc0dIIpH6tUs-o-E&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dxUN4z-ACd6m1OmArPqPNS2S87uwHpU_yLuF1csu4_tXzCEHc6pNNwSW5vQtL7nw86nmTUBgIzy85fjSWho_m5qpWdnOgOjjPTbeMYKl9FgCPJSNOGxXJy1JPQNGyWpKLEo-SY&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
-    "number": 6
+    "number": 5
   },
   {
     "page_url": "https://www.picview.online/2026/11/17_53.html",
@@ -59,26 +60,32 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpeexBwcq9ctdVallyjJXELQw9EVzsbGQ2TVdBTA2Y_3Q3ydY5Reao6fdk9OKKS30NPniAnK1vV1QjWQq43EJsLoRwdcD0Yyh06zGclxdzIlydZH90nMNYSIUEdIOtV1mReiRdcZ-kL_75PfFJ8_2LSw0GhczPfYqucBy-biLqldnkKDhlC4UEYJRVTiI/w1600-h1600-p-k-no-nu/1002922101.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dyR2YmllG5agEEdjf3kWyXDOt7vXCpnqmU91hUxxFXKGQvfFZx-NlBtEApkRzTe7NSE_zoCzC7ri4hTfERbk8_RWVMLC8I_cIvk1rjqJPVaoqBcFfRri9tauLYNRBeKLpRmVSg&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dyjeCNY73MuT85zv4DBzAGDMcEE8P1JbAkDagbAVHjcGJFJ1Qvy4CN5iATdgm8lnQbeGs9Abd2xQ_FPDlLwfBEiNK0aiS1W_xXInLiMzblHVHkiQWsZ8udQAjWb9DeKdu1KfQ&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 6
+  },
+  {
+    "page_url": "https://www.picview.online/2026/11/17_57.html",
+    "title": "সাত পাকে বাঁধা 20 নভেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwFvwlQL4DJ2yLRZ_NRTh6e3lUDQs7gNb30OtEoTajSJdAx0_8fFwwgMGEt1X3f84qrEt7tkEyOrNGEkTv8F37FdRwpOzuq4soZe-Wx5_dtG0EwaClIQNMIfXOHr9vmPAlAUjRolGc5y6X6L94BT4wuqTQ_PSqoXKduGxXoBicUzyaG2w9dk6FUiTkWXk/w1600-h1600-p-k-no-nu/1002922689.jpg",
+    "direct_urls": [],
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dzRSK9q1HYn5fg3L1FSh3A7bcmdIUEBncFTpQMqTazh7G4Ovgbot0_yHhC68UgIIzEwXvgIIFxgh2Lv4fM_d7n2Z_i23eZnTYt8qBiXj9WKh1JmX7tjUSk8gnVGncuQZZE_PuM&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
     "number": 7
   },
   {
-    "number": 8,
-    "page_url": "https://www.picview.online/2026/11/17_57.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
-    "direct_urls": [],
-    "embed_urls": []
-  },
-  {
-    "number": 9,
     "page_url": "https://www.picview.online/2026/11/22_14.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
+    "title": "সাত পাকে বাঁধা 22 নভেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhU16MUxTGHYKetmZaz1_RTXOr5WHMR_FArkh-nqydQ83sr0mgqsi8_kVmNKHjG0sIaJjotJIF0gvBFSTzjR4K4u99Lqz-SEL0szcCqjbUm1xrTCucsoUOQsuezCXF0hQI8fWrXWpCIC0j_UqVO4jijkR89Xo9PXsrDmLEOBwuSrT44tXiElPYt_nY6lMM/w1600-h1600-p-k-no-nu/1002922929.jpg",
     "direct_urls": [],
-    "embed_urls": []
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dz5dkSziRs13nDdLCpNw6YxP12VhucCJ-LqFfPVDQalzecH4PjsNYw_SuEnLJjp3X_m8FUot8uCHhdKM27w2BK9XlAE4zNnJyZcab-LMdf1CbVhNVfmIz4865afWTo5ek6UT2-P&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 8
   },
   {
     "page_url": "https://www.picview.online/2026/11/22_68.html",
@@ -86,10 +93,10 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxza39n0c7uPIgkS3gWgCH_j_8rm8OvqRI3WgJ_Vu4m9WnQwDCOB2YolWhLi5dUaKC8Q91sDF5MKtjXiufpan4oVH3TKmGsBS6Ne7pUWmsgE2qqvR0sGbDI782zElyjxUTpfj2oLppF04DGCJx-Skdd2Jjt3eqsPQ6GRFGsSRtRfUwL_7l5CXYFE3Wpeg/w1600-h1600-p-k-no-nu/1002923073.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dwZUl0vkNLhdVVG-FWQwybcdEahOIfdJaJAISKxgQH9L5y_SVgCZafezrQy_cnj6PVoff2JveVHAKeIEmxhsspzTbSY8At0DesssSstFmhG2pTK6EN1rpGpV71KaFkA8l8Bjs60&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dytoXhbiouMh-oa4rCnBPRgEuR1VlWA2vqfCxErzu5o33PcM8yxDi3mg6xcedgmb0ofhe1gy0oSN7Fe5j1zmJ61YR5IwaPK-J2z7SHQpdza9aGPuHCftZwNK-Go-PaktURXAQy4&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
-    "number": 10
+    "number": 9
   },
   {
     "page_url": "https://www.picview.online/2026/11/24_61.html",
@@ -97,10 +104,10 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-LS5FpdulhG8RPkrsyRyR2rM0eWzQvx8EcXO-m_a9OW8kJdeFuskFPhQ3A3GCgouQUTIBFcJAUVkRzOnUs_cmlBMSE8IQ3xgJBu2-_OfZdZyP5Qd_wzRtrrM6XVjAzhw_t1_eiMQN7lQ3vhFdVhvB_xwsn0gl2LUlmr9OcMLbtvm6-SqFIBtbhE9h2A/w1600-h1600-p-k-no-nu/1002923187.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dzqQIfstepO0eg3cHq4t39YPc3oLch6CYo1WlMeKBxszb3KgcxNL3_PD41aYssge1X2xuSFyZh763SiPxk2a2METc8BO7RrrMM3g-11N94GS1MswFVbzusDqWuz3ddrUaicVdz8&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dz5DJhSix_BEqQH7tHxralvvRTwnPTkDqdawCJBDSm-5SMFXIuTLwwmec0FdLOGK9U9ZZr5rKmE05A753flpCyt1u482Q8ho0R7OrmVfY9IqtJJy9Mw8l5p5aEN2XSAezwZclqy&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
-    "number": 11
+    "number": 10
   },
   {
     "page_url": "https://www.picview.online/2026/11/26_7.html",
@@ -108,18 +115,21 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioU326RvfUj_5LkKENnj0rYDTi7bAnqegBoiVk5_bNihV0F9cF-96716ELdVQV8IeocUnAR-W_lghR9fQ29BG7DId6fLl1XOaXFdeVGsyzpiH_LOImXXvYSGlFb_CarkatFEWiz-pOHoPC_11BpKb371OI04C3aAziHzlrmy90aRF7nFZIxJEW0z0RPjK4/w1600-h1600-p-k-no-nu/IMG_20261126_174915_256.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dzotQs0Tp-ViskBwRwvqxBbJbqMFV_GVxHdrcxjecV2AYr21JWE0Qpl9RvFXGhynGHyjagNcSn9HKyaRYfcr1VSObv1OOtujV-Kh7VrOd7tPFdt5pHCeGwQNAqeOfYrIBhQBg&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dx3b0zm5xpGyeSzW4atBTSznWUSCqV4IeaFdLSEdE20JUH6epQyn6PaF_XgRI1LZzaHHaz9RsoFvb0D3G6SAHw-jP5bLkEXLLpS-up4X9u6saOfms6F0_5yRwPj3amnP21w2ktt&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 11
+  },
+  {
+    "page_url": "https://www.picview.online/2026/11/27_9.html",
+    "title": "সাত পাকে বাঁধা 27 নভেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtmcMOolYaIPxf20BcDVXVrhiSwXQkpPn3OD2RUHgUMqlAS96xb0bjGiHPG3CrVSZ_PSo4C4dySddz-RX5IgcAKbFF6ZuVeQPvqiPrcK6QHgipJZW-aYabzhPOewQQcS6RDDWB9hgS1xHVQ_nbvmOStZChtsKDm281wD-71ZzCeaI_H1SvAn6mY9Jnsyc/w1600-h1600-p-k-no-nu/1002923557.jpg",
+    "direct_urls": [],
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dzVRVy2wAQJmjBHoF_27_KJMn5RQSPqi_lLQbFym5cjQRXHWXYo8JK2nwxzS5DLHVpVtQCFQux9mUIs6PBRV5HLbt6oYrhw5zYwn5rr1mHz8DJqQQmUGyA1CaX9FFitPy7fBb0&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
     "number": 12
-  },
-  {
-    "number": 13,
-    "page_url": "https://www.picview.online/2026/11/27_9.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
-    "direct_urls": [],
-    "embed_urls": []
   },
   {
     "page_url": "https://www.picview.online/2026/11/28_40.html",
@@ -127,10 +137,10 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYC58k6LFunVZ2Jz_Bo1aFMGW2H5l84gUNSvhFKnLGz9lWzbG9UD6MktdPqcMhzHXjLWR6ZKsZ6NQFBT0KdeNaL2oqL9N8cz9k0kT8dtkQWzUFZVU-eIx4OPiq7KHuhpmXEdqSOD3x30lwIT8bKM_FdRI96lyzgPxMyFQRshM3VB1ssasIWZiBHm-BOI8/w1600-h1600-p-k-no-nu/1002923726.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dx4YTJXpQqunwAppKdCPYszT74nCpE7CTB7aZxny3yk4ePJKXwwIpy9vtTetIe0C2Slv3d_5tfO1wqhOhNjLUPmTvVSs9BcLgtEKPtH-ggBm1aUDZtr4IMfKQU_qR8jhV1O1pw&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dyCHkkPDyhQiWR3z5g8iWjW1MNUc85_1vNnpXxu-qAck938EWUt_spqkXGCxvMs4L5LgfEzmD-34wSJoNBqyBBzkHaYYygr1EXiJPb6mVyTv1JFZNnwGB7IyuWCcB3mvhjS5bc&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
-    "number": 14
+    "number": 13
   },
   {
     "page_url": "https://www.picview.online/2026/11/29_2.html",
@@ -138,10 +148,10 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaj09LSTDCGxzI7GU3-gQMxWCQ0e66NsgGy9zBteDz5Z1ByqzbrL9vixPOX_UpeyjmGPT6AxaF3w1YGr_gXcZwdJqTmaXdDuoGwEbmfr9Qb0Gmno0FrHc-brqUOzEqQ-ILHlckspZdwVkg6-qLAnJybSdY0PpzWCKLA5odiZTnWPRqCjjyq2Jq7yTxBmc/w1600-h1600-p-k-no-nu/1002923880.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dweGP9vlDWujJIMzm0ttFwXHHfBtpsk6vxBOg9uDVMOuA2ipZE0m8vhK6Xlt8nnsxFIWBp0SmEqditHYwJBoYMQ2TI1mgJLOTzqGOuArKAM5a3SAVVpSNDZGlx__CW5CMwpRLY&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dzNiS-lJ7cfdYHLZnuJBhYRfPV9So614--yF_VcvYxHJrLHo-Q1Rc24l4UMrCVDOligBGVCC4hWqsnIvYpDSp_XLRYKb_2qUsI0fx4eK6RTwgAr5nHVv1dE-uYulAq-GZs1Ag&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
-    "number": 15
+    "number": 14
   },
   {
     "page_url": "https://www.picview.online/2026/11/blog-post_17.html",
@@ -149,10 +159,10 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigad3Ikw1hzbvtL8T90LWFATTaEtHx441D4tn7cXvpEYvzO_LdQ6KIXNIzXf4jZVcY3PuVczTuyG7H8Us7-F2-pl60pFGmdWi5KWbB34RivxzpK5VSfBrB9uWgb4iTPz03rEtEAJntRkArZ7JA1iN6Lo5AJUxCL55e2GjMHWzJRY7znVfYpA1hK01Wprfm/w1600-h1600-p-k-no-nu/IMG_20261125_173624_796.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dx2zmAa2n-J42CkdK1Q_85MvLZw31EpiKvvcu6d8XHPLnx9P7tCifFBxivVOSb9NESizygJsk4dfyam11Ed6zA9_P4vSQcooAOXh1Dqq9f3FvahIeDYzfS7qGAhw1eZ_YlAfddq&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dwB5epIuqEUEp_ky3EtOFcFkDpaGbEs_mVUCCcHtYFIl9g388W1RFM0BZ3APc6eWrjPHN3tkqYMosN_nrDaekqJokVnwmM8XKE4CVLeZu8xEu8xgOH_V9LjlQMe8S00Wgcy0Ls&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
-    "number": 16
+    "number": 15
   },
   {
     "page_url": "https://www.picview.online/2026/11/blog-post_30.html",
@@ -160,33 +170,53 @@
     "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzw9eWuvef08J77GaO5BrcNjmd33-u1TGzlQFbuH3n5h80iUvkRD-dtGQc0BEZyY3WytnEPM50-r7aJILP2aGi119tc9DXa3nC2Y0wSG_4QlE0Tl8OpwOAiqkDu9P-OyDG8Oh4CBm9sAH3e3W18p7OsmIVxQU0eBjy4F1tvC6aTBB6aG1hoLLht1Mld8Tu/w1600-h1600-p-k-no-nu/IMG_20261130_195631_437.jpg",
     "direct_urls": [],
     "embed_urls": [
-      "https://www.blogger.com/video.g?token=AD6v5dzaLpj2nCAoOIqoI6hrRLe2lG1p6vz0WnVy7Y8dga1lpvwC5LJj2L28w4qYNU-2JcoYnJwWFqjcSoMKVKo-8wOvJg9vcwSBZlgjdb_BHmGe4wk3qfdbMt9ULkhTNKonvgdqYHU&origin=www.picview.online",
+      "https://www.blogger.com/video.g?token=AD6v5dy7haAe5K07_V4EFzxUgZ-LsySsCCO4OR6ooWgajeipgBzgCVZMJgARZMWMuP6ZQUgkSSjyhC6XONJYiDwbiPK9D9hiCch4QnAPzp8gPDd43IrNHPHFpX2C3jSuuthOcrJiMf0&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 16
+  },
+  {
+    "page_url": "https://www.picview.online/2026/12/01_15.html",
+    "title": "সাত পাকে বাঁধা 02 ডিসেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzStXHFZwoWlvKcuqNEAkxCT3j1ccI9riNri1ATHp-Pa5w0Q6RcD5v6iXwu1PC8Q-mwyPoRcKDBi8W3eABMopSMnnsj6ne9y-21zuJjxjCVDLU4xa_xW9_g3aL_6VnL64oKobvKQjTpdnZkGOpOtCJAf2ARnX4NRtx-G55fPj0zPWzWyEgeUhiYMAwUhI/w1600-h1600-p-k-no-nu/1002942356.jpg",
+    "direct_urls": [],
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dyJtdN6R7gsQQTZtsIDMvtx-vgYqhVTFKrGOX_K9GoxWS1z2PuKbt3GkaI_GyppD8AZ0rLrC0pKLG7vtObTPAj7jDSBP2u8z94V58h9oqAkUjz2zYqDtYgeMFrZdHYYUA-Qk3jN&origin=www.picview.online",
       "https://www.youtube.com/embed/$1"
     ],
     "number": 17
   },
   {
-    "number": 18,
-    "page_url": "https://www.picview.online/2026/12/01_15.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
+    "page_url": "https://www.picview.online/2026/12/01_265.html",
+    "title": "সাত পাকে বাঁধা 04 ডিসেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCndV5fInWo3J77dfv-9bQtq-mTTY-IjnktdIkVsBJx5Xo3BiCbziM8AyIWLCIYuOnUEs00VVU4V2apeAVtq-cjWCzxX3ObsleVJJZWDcWt99G1Kpzzl-p49iYdH9aUHchNKG9n44mV9iZPlAkA3bp7wzRBMySZ4bdTR-sB_G4-e0o0DBMEWX3m_is5G0/w1600-h1600-p-k-no-nu/1002942616.jpg",
     "direct_urls": [],
-    "embed_urls": []
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dzI3AvVUrU0aiYchu37vZv5q-DAv5Rn7jAw9s0XYBsCJbRCptoUe3iB4FePGHmYsLXXRMUOIkuehYVGoobF8GvmNnUFTsmYTvVDxlSsjShON6lLHh_ami6C89ldk4u5N4nB1duN&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 18
   },
   {
-    "number": 19,
     "page_url": "https://www.picview.online/2026/12/01_8.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
+    "title": "সাত পাকে বাঁধা 03 ডিসেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivRM-_XDq7ygpYcHlzcV_j3YTkK1D_xyAk98moRMZz3AGOPOg2qWBLc3tlN-P5q3P14sk7BtOXhNZnhoP_9yptDUuaDqO7X6HVDfYphuudqlYm0rjPHpySTR2Wpn3HgUVg-8XNzIjv7Pyrq2Myrd4toKeYHj3fZtW6ylW1NdUfuiH2lpCNTW99UDNvZ4k/w1600-h1600-p-k-no-nu/1002942484.jpg",
     "direct_urls": [],
-    "embed_urls": []
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dzyf9orPweKzZVXuDazLN38rIMo09Q51asP7HHxBU2Sf4-FIrIAjeufHMF7ShzH6_uYBYA8N72XxJnHn-TGH0KTuuB9UTZJCF75RLlbXzMtKpo7UpPUc_0HRwMmVZLXKVVQoMT7&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 19
   },
   {
-    "number": 20,
     "page_url": "https://www.picview.online/2026/12/01_82.html",
-    "error": "HTTP Error 429: Too Many Requests",
-    "title": "",
+    "title": "সাত পাকে বাঁধা 01 ডিসেম্বর | সাত পাকে বাঁধা আজকের পর্ব",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5GhF4mFhwnwHq85-HYBfOIwPOA_9m1-Yh5AtvXIpjK_hsphrGnP-anM-XzvHlRjSZyOySx-sPfdmNL5D0FSXqs-LcnNb1ayeENzgdpFFXpYuBIhQPmJV6k4YwmGbm2jmIa6MX2gigG_LCgIQ0zmI7iRhQ2UdyRujwHn6tmrDEvFikQWBze0ACFjLZ0Yw/w1600-h1600-p-k-no-nu/1002933171.jpg",
     "direct_urls": [],
-    "embed_urls": []
+    "embed_urls": [
+      "https://www.blogger.com/video.g?token=AD6v5dxYg4i165iar3Re3T88-qJoNWf1Jc0ZEvHuESfnDe25FfFBnXpARCa0YwfX-s8ilnj-SKu21QrD-kP1H2jKRTzjquzNi0p9GGavPZfPkdmJiDjvG2SmZb7oGTdNFCxrUD1j7hg&origin=www.picview.online",
+      "https://www.youtube.com/embed/$1"
+    ],
+    "number": 20
   }
 ]
